@@ -1,3 +1,3 @@
 # Domein
 
-[!image](Assets/Domein.svg)
+[[Assets/Domein.svg]]
