@@ -1,18 +1,48 @@
-## GO API
+# Gebruik
 
-To run the GO API:
+## Code Runner
+
+Om de Code Runner in te schakelen is enkel het volgende commando nodig:
 
 ```bash
+docker run -v /var/run/docker.sock:/var/run/docker.sock -p 8080:8080 --rm -d ghcr.io/windesheim-hbo-ict/coderunner
+```
+
+<details>
+<summary><h3>Uitleg docker run commando</h3></summary>
+
+Het docker run commando zorgt ervoor dat de Code Runner kan functioneren zoals de bedoeling is. Echter zijn een paar dingen van belang bij dit commando:
+
+
+| Parameter                                      | Uitleg                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `Docker run`                                   | Duidt op het willen starten van een docker container.                                                                                                                                                                                                                                                                                                                                                                    |
+| `-v /var/run/docker.sock:/var/run/docker.sock` | Het *-v* parameter zorgt ervoor dat het bestand dat voor de *:* wordt geplaatst op de locatie die achter de *:* staat. Dit *docker.sock* bestand zorgt voor de communicatie met de Docker engine. Door dit bestand te verbinden met de Code Runner container kan de Code Runner de host Docker engine aansturen. Dit wordt gebruikt om nieuwe containers op te halen en op te starten (Zie: `Language Execution Units`). |
+| `-p 8080:8080`                                 | Het parameter *-p* legt een verbinding tussen de een port van de host een een port van de host. Hier wordt dus port 8080 van de host gekoppeld met 8080 van de container. Omdat de API van de Code Runner op 8080 draait zorgt dit ervoor dat deze van buiten de container aan te spreken is op `localhost:8080`.                                                                                                        |
+| `--rm`                                         | Het parameter *--rm* zorgt ervoor dat de Docker container verwijderd wordt als deze klaar is met draaien. Na het draaien van de Code Runner hoeft de container niet meer te bestaan dus zal deze automatisch worden verwijderd.                                                                                                                                                                                          |
+| `-d`                                           | Het parameter *-d* zorgt ervoor dat de container *detached* wordt gestart. Dit betekend dat de container in de achtergrond draait en dus zal blijven draaien ook als de huidige terminal sessie stopt.                                                                                                                                                                                                                   |
+| `ghcr.io/windesheim-hbo-ict/coderunner`        | Dit is de naam van de image die gedraaid moet worden. De Code Runner bevindt zich op de [Github Container Registry](https://ghcr.io/windesheim-hbo-ict/coderunner) dus zal deze van daar worden gedownload om vervolgens gestart te worden.                                                                                                                                                                              |
+
+</details>
+# Development
+
+## Code Runner
+
+### GO API
+
+Om de GO API te activeren is het volgende commando nodig:
+
+```bash
+cd ./CodeRunner
 go run .
 ```
 
-## Docker
+### Docker
 
-> NOTE! The Docker container is not working yet.
-
-To run the Docker container:
+Om de docker container zelf te bouwen en uit te voeren is het volgende commando nodig:
 
 ```bash
+cd ./CodeRunner/
 docker build -t coderunner .
-docker run -p 8080:8080 coderunner
+docker run -v /var/run/docker.sock:/var/run/docker.sock -p 8080:8080 coderunner
 ```

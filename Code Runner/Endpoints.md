@@ -1,6 +1,6 @@
 ## POST `/run`
 
-This endpoint receives a JSON object with the following properties:
+Dit endpoint verwacht een JSON body gevuld met de volgende eigenschappen:
 
 ```json
 {
@@ -11,4 +11,4 @@ This endpoint receives a JSON object with the following properties:
 }
 ```
 
-And returns the text output of the code execution.
+Het antwoord van dit endpoint zal de output zijn van de code.
