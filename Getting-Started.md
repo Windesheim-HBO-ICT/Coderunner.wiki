@@ -24,6 +24,7 @@ Het docker run commando zorgt ervoor dat de Code Runner kan functioneren zoals d
 | `ghcr.io/windesheim-hbo-ict/coderunner`        | Dit is de naam van de image die gedraaid moet worden. De Code Runner bevindt zich op de [Github Container Registry](https://ghcr.io/windesheim-hbo-ict/coderunner) dus zal deze van daar worden gedownload om vervolgens gestart te worden.                                                                                                                                                                              |
 
 </details>
+
 # Development
 
 ## Code Runner
