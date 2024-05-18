@@ -6,9 +6,9 @@ Een language definition bevat de volgende parameters:
 ```json
 {
 	// De naam van de taal
-    "language": "string",
+        "language": "string",
 	// De afkorting van de taal
-    "shorthand": "string",
+        "shorthand": "string",
 	// De naam van de LXU Docker image
 	"image": "string",
 	// OPTIONEEL - Zet deze boolean op true als de image niet van een container registry komt
