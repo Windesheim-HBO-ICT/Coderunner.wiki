@@ -8,7 +8,7 @@ De API voor de Code Runner is eenvoudig te bouwen, de GO applicatie kan direct n
 
 ## Docker CLI bouwen
 
-Omdat de Code Runner communiceert met de Docker engine van de host is Docker CLI nodig om deze verbinding te gebruiken. Gelukkig is de Docker CLI eenvoudig te bouwen in de Golang container omdat deze ook geschreven is in GO. Om de CLI te bouwen is er een build script te vinden in de Docker CLI GitHub repo.
+Omdat de Code Runner communiceert met de Docker engine van de host is de [Docker CLI](https://github.com/docker/cli) nodig om deze verbinding te gebruiken. Gelukkig is de Docker CLI eenvoudig te bouwen in de Golang container omdat deze ook geschreven is in GO. Om de CLI te bouwen is er een build script te vinden in de Docker CLI GitHub repo.
 
 ## Uiteindelijke container
 
