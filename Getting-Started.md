@@ -25,6 +25,23 @@ Het docker run commando zorgt ervoor dat de Code Runner kan functioneren zoals d
 
 </details>
 
+## Code Block
+![image](https://github.com/Windesheim-HBO-ICT/Deeltaken/assets/42808385/66ff002f-f786-43c0-950e-0667c1303449)
+
+Het `code-block` webcomponent is een interactieve code-editor die gebruik maakt van de Monaco Editor. Hiermee kan code worden geschreven met syntax highlighting, code-uitvoeringsmogelijkheden en een optionele sandbox-modus voor het selecteren van verschillende programmeertalen.
+
+Wanneer de `code-block` code wordt uitgevoerd, wordt het gestuurd naar de lokale instantie van de `Code Runner`; die de code vervolgens uitvoerd. Meer informatie over het component is te vinden op de [Code Block Details](./Code-Block-Details) pagina.
+
+### Installatie
+Om de `code-block` webcomponent te gebruiken voeg je de volgende code toe aan je project:
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/windesheim-hbo-ict/deeltaken@latest/CodeBlock/codeBlock.js"></script>
+<code-block sandbox language="javascript">console.log("Hello, world!");</code-block>
+```
+
+De Monaco Editor dependencies worden automatisch geïmporteerd.
+
 # Development
 
 ## Code Runner
