@@ -5,7 +5,7 @@
 Om de Code Runner in te schakelen is enkel het volgende commando nodig:
 
 ```bash
-docker run -v /var/run/docker.sock:/var/run/docker.sock -p 8080:8080 --rm -d ghcr.io/windesheim-hbo-ict/Coderunner
+docker run -v /var/run/docker.sock:/var/run/docker.sock -p 8080:8080 --rm -d ghcr.io/windesheim-hbo-ict/coderunner
 ```
 
 <details>
